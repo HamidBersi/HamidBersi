@@ -4,12 +4,11 @@ Recherche d’un contrat d’apprentissage **TSSR**, technicien supérieur syst�
 
 Des outils déjà en service :
 
-| Lieu | Outil |
-| --- | --- |
-| La Félicità, Furdenheim | [Menu et suggestions du jour](https://github.com/HamidBersi/Felicita-suggestion) · [site vitrine](https://github.com/HamidBersi/Feliccita-Site) |
-| La Grappa, Strasbourg | [Carte digitale](https://github.com/HamidBersi/La-Grappa-menu) |
+**La Félicità, Furdenheim.** Menu en 4 langues par QR code, suggestions du jour sur l’écran en salle, et espace gérant pour la carte (plats, prix, ruptures, impression) et pour les suggestions (ajout, photo, ordre), depuis le téléphone. [Logiciel](https://github.com/HamidBersi/Felicita-suggestion) · [site vitrine](https://github.com/HamidBersi/Feliccita-Site)
 
-Les menus sont en français, anglais, allemand et italien. L’équipe les met à jour depuis le téléphone, les clients les lisent au QR code.
+**La Grappa, Strasbourg.** Menu en 4 langues par QR code, et espace gérant pour les plats, les prix, l’ordre, l’impression et le QR, depuis le téléphone. [Carte digitale](https://github.com/HamidBersi/La-Grappa-menu)
+
+Les clients lisent la carte au QR code. L’équipe la met à jour sans réimprimer à la main.
 
 [RestoGest](https://github.com/HamidBersi/RestoGest) : fournisseurs, catalogue et commandes. API Express, Postgres, Docker.
 
